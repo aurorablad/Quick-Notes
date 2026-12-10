@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Quick Notes
+Comment=Sticky notes and voice notes (offline)
+Exec=quick-notes
+Icon=quick-notes
+Categories=Utility;
+Terminal=false
