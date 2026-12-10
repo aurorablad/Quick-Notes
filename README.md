@@ -1,5 +1,7 @@
 # Quick Notes 0.0.1
 
+<img width="880" height="760" alt="quick-notes" src="https://github.com/user-attachments/assets/31b33dae-55fa-46ac-b4a6-615b00fdcb65" />
+
 Sticky notes and voice notes for the Linux desktop. Made for LCOS (Devuan, Xfce, X11) to replace
 Xfce Notes, and it runs on other GTK 3 desktops (tested on MX Linux).
 
